@@ -1,0 +1,53 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.Python
+.venv/
+venv/
+backend/venv/
+backend/__pycache__/
+.pytest_cache/
+.mypy_cache/
+
+# --- Node / frontend ---
+node_modules/
+frontend/node_modules/
+dist/
+frontend/dist/
+backend/static_react/
+.cache/
+frontend/public/screensaver.jpg
+frontend/public/screensavers/
+
+# --- Secrets / local config ---
+.env
+.env.*
+!.env.example
+!backend/.env.example
+*.local
+credentials.json
+token_cache.json
+*.pem
+*.key
+*.crt
+*.cer
+*.p12
+*.pfx
+
+# --- Logs / temp ---
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+*.tmp
+*.temp
+
+# --- OS / editor ---
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
